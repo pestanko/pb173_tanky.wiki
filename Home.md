@@ -12,27 +12,30 @@
 
 ## TODO:
 * **World**
- * Fork -> Create tanks - Respawn tanks
+ * Respawn tanks
  * NCurses - Draw map
  * Parse input - check if number ...
 * **Tank**
  * Arguments
+ * Sleep
 * **Tank Client**
   * Arguments
 * **Other**
 
 ## In Progress
 * **World**
- * Arguments - wermington
 
 * **Tank**
 * **Tank Client**
 * **Other**
- * File Structure - wermignton
- * CMakeFile - wermington
+
 
 ## Done:
 * **World**
+ * Fork Tanks
+ * Arguments
 * **Tank**
 * **Tank Client**
 * **Other**
+ * File Structure
+ * CMakeFiles
