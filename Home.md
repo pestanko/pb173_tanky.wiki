@@ -13,7 +13,6 @@
 ## TODO:
 * **World**
  * Respawn tanks
- * NCurses - Draw map
  * Parse input - check if number ...
 * **Tank**
  * Arguments
@@ -34,6 +33,7 @@
 * **World**
  * Fork Tanks
  * Arguments
+ * NCurses - Draw map
 * **Tank**
 * **Tank Client**
 * **Other**
