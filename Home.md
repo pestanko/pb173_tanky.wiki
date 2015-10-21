@@ -14,6 +14,7 @@
 * **World**
  * Respawn tanks
  * Parse input - check if number ...
+ * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
 * **Tank**
  * Arguments
  * Sleep
