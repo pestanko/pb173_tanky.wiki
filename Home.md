@@ -2,6 +2,7 @@
 
 ## Contributors
 * Wermington (410338)
+* pthutta (433395)
 
 
 ## Info:
@@ -16,8 +17,6 @@
  * Parse input - check if number ...
  * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
 * **Tank**
- * Arguments
- * Sleep
 * **Tank Client**
   * Arguments
 * **Other**
@@ -26,6 +25,8 @@
 * **World**
 
 * **Tank**
+ * Arguments - ph
+ * Sleep
 * **Tank Client**
 * **Other**
 
