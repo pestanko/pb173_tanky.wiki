@@ -18,7 +18,6 @@
  * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
 * **Tank**
 * **Tank Client**
-  * Arguments
 * **Other**
 
 ## In Progress
@@ -38,6 +37,7 @@
  * Arguments
  * Sleep
 * **Tank Client**
+  * Arguments
 * **Other**
  * File Structure
  * CMakeFiles
