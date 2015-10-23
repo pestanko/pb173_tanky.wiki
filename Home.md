@@ -15,7 +15,6 @@
 ## TODO:
 * **World**
  * Respawn tanks
- * Parse input - check if number ...
  * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
 * **Tank**
 * **Tank Client**
@@ -24,10 +23,8 @@
 
 ## In Progress
 * **World**
-
+ * Parse input - check if number ...
 * **Tank**
- * Arguments - ph
- * Sleep
 * **Tank Client**
 * **Other**
 
@@ -38,6 +35,8 @@
  * Arguments
  * NCurses - Draw map
 * **Tank**
+ * Arguments
+ * Sleep
 * **Tank Client**
 * **Other**
  * File Structure
