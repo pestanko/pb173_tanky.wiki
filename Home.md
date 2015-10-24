@@ -22,7 +22,6 @@
 
 ## In Progress
 * **World**
- * Parse input - check if number ...
 * **Tank**
 * **Tank Client**
 * **Other**
@@ -33,6 +32,7 @@
  * Fork Tanks
  * Arguments
  * NCurses - Draw map
+ * Parse input - check if number ...
 * **Tank**
  * Arguments
  * Sleep
