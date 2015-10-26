@@ -27,8 +27,7 @@ u tanků
 
 ## In Progress
 * **World**
- * /var/run/world.pid - Wermington
- * --round-time N - Wermington
+
 * **Tank**
 * **Tank Client**
 * **Other**
@@ -42,6 +41,8 @@ u tanků
  * Parse input - check if number ...
  * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
  * Respawn tanks
+ * /var/run/world.pid
+ * --round-time N
 * **Tank**
  * Arguments
  * Sleep
