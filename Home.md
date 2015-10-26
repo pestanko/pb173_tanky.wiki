@@ -9,19 +9,26 @@
 
 ## Info:
 * Coding Style: **Kernel**
-* Logging: **TODO**
+* Logging: OWN - Syslog support - as ".so" file
 * Build: **CMake** ?
 
 
 ## TODO:
 * **World**
- * Respawn tanks
+ * signály
+ * world komunikuje s tanky pomocí nepojmenované roury, více
+u tanků
+ * 
 * **Tank**
 * **Tank Client**
+* **World Client**
+ - All
 * **Other**
 
 ## In Progress
 * **World**
+ * /var/run/world.pid - Wermington
+ * --round-time N - Wermington
 * **Tank**
 * **Tank Client**
 * **Other**
@@ -34,6 +41,7 @@
  * NCurses - Draw map
  * Parse input - check if number ...
  * Restructurize - split definition into multiple files (draw.h/c, tank.h/c)
+ * Respawn tanks
 * **Tank**
  * Arguments
  * Sleep
@@ -42,3 +50,4 @@
 * **Other**
  * File Structure
  * CMakeFiles
+ * Logger
