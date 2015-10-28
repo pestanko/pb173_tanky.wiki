@@ -15,11 +15,13 @@
 
 ## TODO:
 * **World**
- * signály
- * world komunikuje s tanky pomocí nepojmenované roury, více
-u tanků
- * 
+ * Send / receive signals
+ * Read action from pipes
+ * Round system
+ * Logging of destroyed tanks
+ * Format map in pipe
 * **Tank**
+ * Do action
 * **Tank Client**
 * **World Client**
  - All
@@ -27,7 +29,6 @@ u tanků
 
 ## In Progress
 * **World**
-
 * **Tank**
 * **Tank Client**
 * **Other**
@@ -43,9 +44,11 @@ u tanků
  * Respawn tanks
  * /var/run/world.pid
  * --round-time N
+ * Pipes for tanks
 * **Tank**
  * Arguments
  * Sleep
+ * Reacting to signals
 * **Tank Client**
   * Arguments
 * **Other**
