@@ -15,9 +15,6 @@
 
 ## TODO:
 * **World**
- * Send / receive signals
- * Read action from pipes
- * Round system
  * Logging of destroyed tanks
  * Format map in pipe
 * **Tank**
@@ -29,6 +26,9 @@
 
 ## In Progress
 * **World**
+ * Send / receive signals
+ * Read action from pipes
+ * Round system
 * **Tank**
 * **Tank Client**
 * **Other**
