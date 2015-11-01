@@ -18,7 +18,7 @@
  * Logging of destroyed tanks
  * Format map in pipe
 * **Tank**
- * Do action
+ * Do action - output to pipe
 * **Tank Client**
 * **World Client**
  - All
@@ -30,6 +30,7 @@
  * Read action from pipes
  * Round system
 * **Tank**
+ * Do action (kejnar)
 * **Tank Client**
 * **Other**
 
