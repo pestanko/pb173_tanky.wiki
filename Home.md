@@ -20,7 +20,6 @@
 * **Tank**
  * Output action to pipe
 * **Tank Client**
-* **World Client**
  - All
 * **Other**
 
@@ -29,9 +28,7 @@
  * Send / receive signals
  * Read action from pipes
  * Round system
-* **Tank**
-* **Tank Client**
-* **Other**
+* **World Client**
 
 
 ## Done:
