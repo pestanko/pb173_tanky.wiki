@@ -21,8 +21,6 @@
  * Output action to pipe
 * **Tank Client**
 
-* **World Client**
- * help
 * **Other**
 
 ## In Progress
@@ -45,6 +43,8 @@
  * --round-time N
  * Pipes for tanks
  * Format map in pipe
+* **World Client**
+ * help
 * **Tank**
  * Arguments
  * Sleep
