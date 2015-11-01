@@ -30,7 +30,6 @@
  * Read action from pipes
  * Round system
 * **Tank**
- * Do action (kejnar)
 * **Tank Client**
 * **Other**
 
