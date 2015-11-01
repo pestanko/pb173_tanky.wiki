@@ -18,7 +18,7 @@
  * Logging of destroyed tanks
  * Format map in pipe
 * **Tank**
- * Do action - output to pipe
+ * Output action to pipe
 * **Tank Client**
 * **World Client**
  - All
@@ -50,6 +50,7 @@
  * Arguments
  * Sleep
  * Reacting to signals
+ * Do action
 * **Tank Client**
   * Arguments
 * **Other**
