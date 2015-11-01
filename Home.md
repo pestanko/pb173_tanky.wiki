@@ -16,7 +16,7 @@
 ## TODO:
 * **World**
  * Logging of destroyed tanks
- * Format map in pipe
+
 * **Tank**
  * Output action to pipe
 * **Tank Client**
@@ -44,6 +44,7 @@
  * /var/run/world.pid
  * --round-time N
  * Pipes for tanks
+ * Format map in pipe
 * **Tank**
  * Arguments
  * Sleep
