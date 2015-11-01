@@ -20,7 +20,7 @@
 * **Tank**
  * Output action to pipe
 * **Tank Client**
- - All
+ - help
 * **Other**
 
 ## In Progress
