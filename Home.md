@@ -10,16 +10,20 @@
 ## Info:
 * Coding Style: **Kernel**
 * Logging: OWN - Syslog support - as ".so" file
-* Build: **CMake** ?
+* Build: **CMake** 
 
 
 ## TODO:
 * **World**
  * Logging of destroyed tanks
-
+ * fork to thread
+ * threads - mask signals
+ * pass pipe as thread parameter
 * **Tank**
  * Output action to pipe
-* **Tank Client**
+* **Tank Client** - nothing to do
+* **World Client** - for now done.
+
 
 * **Other**
 
@@ -29,6 +33,8 @@
  * Read action from pipes
  * Round system
 * **World Client**
+ * for scanf - use thread
+
 
 
 ## Done:
@@ -52,6 +58,7 @@
  * Do action
 * **Tank Client**
   * Arguments
+* **World Client**
 * **Other**
  * File Structure
  * CMakeFiles
