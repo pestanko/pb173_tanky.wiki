@@ -19,7 +19,7 @@
 ## TODO:
 * **World**
  * Logging of destroyed tanks
- * threads - mask signals -- NOT TESTED - BUT DONE (Not working)
+ * React to destroyed tanks
 * **Tank**
  * Output action to pipe -- HMM... -- NOT TESTED
  * Tank is not responding to USR2 signal -- no idea why -- please refactor
@@ -53,6 +53,8 @@
  * Format map in pipe
  * fork to thread
   * pass pipe as thread parameter
+ * threads - mask signals
+
 * **World Client**
  * help
 * **Tank**
