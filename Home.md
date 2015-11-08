@@ -16,11 +16,10 @@
 ## TODO:
 * **World**
  * Logging of destroyed tanks
- * fork to thread
- * threads - mask signals
- * pass pipe as thread parameter
+ * threads - mask signals -- NOT TESTED - BUT DONE (Not working)
 * **Tank**
- * Output action to pipe
+ * Output action to pipe -- HMM... -- NOT TESTED
+ * Tank is not responding to USR2 signal -- no idea why -- please refactor
 * **Tank Client** - nothing to do
 * **World Client** - for now done.
 
@@ -49,6 +48,8 @@
  * --round-time N
  * Pipes for tanks
  * Format map in pipe
+ * fork to thread
+  * pass pipe as thread parameter
 * **World Client**
  * help
 * **Tank**
