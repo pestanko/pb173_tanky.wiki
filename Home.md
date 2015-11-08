@@ -1,5 +1,8 @@
 # Project PB173 - Internet of Tanks
 
+## Struktura:
+[TU](https://github.com/wermington/pb173_tanky/wiki/Struktura)
+
 ## Contributors
 * Wermington (410338)
 * pthutta (433395)
