@@ -33,8 +33,6 @@
  * Tank is not responding to USR2 signal -- no idea why -- please refactor
 * **Tank Client** - nothing to do
 * **World Client** - for now done.
-
-
 * **Other**
 
 ## In Progress
@@ -62,6 +60,7 @@
  * fork to thread
   * pass pipe as thread parameter
  * threads - mask signals
+ * w_info->board substituted by w_info->tanks
 
 * **World Client**
  * help
