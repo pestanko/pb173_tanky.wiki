@@ -10,6 +10,14 @@
 * kejnar (410229)
 
 
+# TODO:
+* ak by ste sa moc nudili prerobte cely projekt tak, aby nevyuzival board - ale pole tankov =>
+* bude pole tankov ktore bude obsahvoat ukazatele na strukturu tank_info a bude sa prechadzat len ta
+* treba k tomu napisat funkcie:
+ * check collision
+ * prepisat ostatne
+ * funkciu ktorej zadate suradnice a ona vrati: 0 - neni tank, 1 - je tank
+
 ## Info:
 * Coding Style: **Kernel**
 * Logging: OWN - Syslog support - as ".so" file
