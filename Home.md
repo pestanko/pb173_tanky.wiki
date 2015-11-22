@@ -61,6 +61,7 @@
   * pass pipe as thread parameter
  * threads - mask signals
  * w_info->board substituted by w_info->tanks
+ * inotify a lock PIDu
 
 * **World Client**
  * help
